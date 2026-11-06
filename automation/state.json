@@ -7,6 +7,13 @@
       "url": "https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm",
       "sha256": "7b33dd8e8286ffa762f1ec6ec73ca51219c024637076d5c31ad3bd8bd45c2763",
       "outcome": "verified-existing"
+    },
+    "国办发明电〔2026〕10号": {
+      "year": 2027,
+      "title": "国务院办公厅关于2027年部分节假日安排的通知",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm",
+      "sha256": "6a2b10c242edd8cde9b966e1535ba4d191a1eaef3d4834dc969da0df4afe619a",
+      "outcome": "published"
     }
   },
   "lastSuccessfulMonth": "2026-11"
