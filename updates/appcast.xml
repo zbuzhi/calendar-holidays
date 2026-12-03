@@ -4,20 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>不知时日历</title>
         <item>
-            <title>0.2.2</title>
-            <pubDate>Wed, 11 Nov 2026 20:33:56 +0800</pubDate>
+            <title>0.2.3</title>
+            <pubDate>Thu, 03 Dec 2026 23:14:49 +0800</pubDate>
             <link>https://github.com/zbuzhi/menubar-calendar/releases</link>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[- 精简日期详情，首次安装默认隐藏星座和节气相关显示。
-- 假期数据一键更新全部已发布年份。
-- 支持触摸板切月、小记随日历日期切换。
+            <description sparkle:format="plain-text"><![CDATA[修复了一些问题，优化了一些功能
 ]]></description>
-            <enclosure url="https://github.com/zbuzhi/menubar-calendar/releases/download/app-v0.2.2/menubar-calendar-0.2.2-universal.zip" length="4585201" type="application/octet-stream" sparkle:edSignature="5h4+9c71RSIKm3h+q0zk97bOWizXbElx1hpl6BCYmyF7ZIFFkz66YF4bIsCFsy3IIr+chBalFQsqsSgvipaQDg=="></enclosure>
+            <enclosure url="https://github.com/zbuzhi/menubar-calendar/releases/download/app-v0.2.3/menubar-calendar-0.2.3-universal.zip" length="4816904" type="application/octet-stream" sparkle:edSignature="PvKBXcAD9M/mdduuog0cGYas/TJ1CEiowYsGt+nAeD8DrmV0wce6X/LfibL0TNPAmpjrreCl6ksEaXSa3MJvAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QBffpoz69Ec8hw5cgG05M7q0QV2qU1Tl1MaQhFvdPBJ8Ewr2z7Gw+YRLkL4+PlFgGRkfPzE2yVyb2AP/GmMoDA==
-length: 1420
+edSignature: pUZx3s4BXrA1iJkrw14x2ybyX3+YT4B2jqujLDjqvNI+WvvfImP6mGWJjD7V+AW+ePzLYKoGDnqizx5VlpprBA==
+length: 1280
 -->
